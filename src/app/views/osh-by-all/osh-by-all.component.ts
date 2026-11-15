@@ -25,7 +25,7 @@ export const OSH_CONFIG = {
     }
   ],
   submitDeadline: '2026-11-12T23:55:00+05:30',
-  registrationDeadline: '2026-11-13T17:00:00+05:30',
+  registrationDeadline: '2026-11-18T11:00:00+05:30',
   eventEnd: '2026-11-19T17:30:00+05:30'
 } as const;
 
@@ -141,7 +141,7 @@ export class OshByAllComponent implements OnInit, AfterViewInit, OnDestroy {
 
   readonly deadlines = [
     { id: 'submit', label: 'Submit a startup idea', date: '12 November 2026', note: '11:55 PM IST | Free' },
-    { id: 'register', label: 'Register to attend', date: '13 November 2026', note: '5:00 PM IST | Fee applies' },
+    { id: 'register', label: 'Register to attend', date: '18 November 2026', note: '11:00 AM IST | Fee applies' },
     { id: 'poster', label: 'Poster presentations', date: '18 November 2026', note: 'Morning | Printed poster' },
     { id: 'oral', label: 'Oral presentations', date: '19 November 2026', note: '3-minute talk + 2-minute Q&A' }
   ];
@@ -233,7 +233,7 @@ export class OshByAllComponent implements OnInit, AfterViewInit, OnDestroy {
       this.countdown = 'Submissions closed';
       this.banner = this.registrationClosed
         ? 'Conference registration has closed. The IISc programme takes place on 18-19 November 2026.'
-        : 'Startup idea submissions are closed. Conference registration remains open until 13 November 2026 at 5:00 PM IST.';
+        : 'Startup idea submissions are closed. Conference registration remains open until 18 November 2026 at 11:00 AM IST.';
       return;
     }
 
@@ -242,7 +242,7 @@ export class OshByAllComponent implements OnInit, AfterViewInit, OnDestroy {
     const minutes = Math.floor((remaining % 3600000) / 60000);
 
     this.countdown = `${days}d ${hours}h ${minutes}m`;
-    this.banner = `Startup idea submissions close on 12 November 2026 at 11:55 PM IST (${this.countdown} remaining). Conference registration closes on 13 November at 5:00 PM IST.`;
+    this.banner = `Startup idea submissions close on 12 November 2026 at 11:55 PM IST (${this.countdown} remaining). Conference registration closes on 18 November at 11:00 AM IST.`;
   }
 
   go(id: string, event?: Event): void {
