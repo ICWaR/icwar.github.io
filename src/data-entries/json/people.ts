@@ -918,7 +918,7 @@ export const postDoctoralScholars = [
         Designation: "Research Associate" ,
         'Degree and Affiliation': "PhD, Water Resources Engineering (Climate Extremes) | IIT Delhi (2026)" ,
         Project: "UNLOCKING: Unlocking Local Knowledge Production for Global Water Reanalysis (Schmidt Sciences)",
-        email: "" ,
+        email: "debankanab@iisc.ac.in" ,
         imgSrc: "../../assets/images/Post Doc/Dr.Debankana_Bhattacharjee.webp",
       },
     ],

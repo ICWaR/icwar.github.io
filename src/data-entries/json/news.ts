@@ -1,12 +1,6 @@
 
 export const newsJson = [
 {
-  title:"Indo-French Monsoon School on Remote-Sensing for Critical Zone Science. 15-17 October 2026. Apply Now!",
-  date:"24/08/2026",
-  imgSrc:"../../../assets/images/Monsoon School/ProgramSchedule2026.webp",
-  redirectTo:'/events/monsoon-school'
-},
-{
   title:"ILR dreams of a Pyrrhic victory",
   date:"12/06/2026",
   imgSrc:"../../../assets/images/News/ILR-dreams.avif",
