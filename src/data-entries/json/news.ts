@@ -1,6 +1,12 @@
 
 export const newsJson = [
 {
+  title: "Thermodynamics of the Earth System (Workshop & Short Course). Last Date: 20 January 2027. Apply Now!",
+  date: "28/12/2026",
+  imgSrc: "../../../assets/images/ThESys flyer.png",
+  redirectTo: "../../../assets/pdfs/ThESys flyer.pdf"
+},
+{
   title:"ILR dreams of a Pyrrhic victory",
   date:"12/06/2026",
   imgSrc:"../../../assets/images/News/ILR-dreams.avif",

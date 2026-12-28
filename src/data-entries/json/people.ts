@@ -275,15 +275,6 @@ export const researchStudents = [
         imgSrc: "../../assets/images/Research/Sarat.webp",
       },
       {
-        name: "Diljit Dutta" ,
-        'Degree Registered': "PhD" ,
-        'Degree and Affiliation': "M.Tech | IIT Guwahati" ,
-        'Name of Supervisors': "Prof. Srinivas V. V. and Prof. Govindasamy Bala",
-        'Research Topic': "Impact of climate change on compound coastal flooding risk in India",
-        email: "diljitdutta@iisc.ac.in" ,
-        imgSrc: "../../assets/images/Research/Diljit_Dutta.webp",
-      },
-      {
         name: "Shairik Sengupta" ,
         'Degree Registered': "PhD" ,
         'Degree and Affiliation': "M.Sc, Environmental Science | Jawaharlal Nehru University, New Delhi" ,
@@ -299,14 +290,6 @@ export const researchStudents = [
         'Research Topic': "Historical reconstruction of GRACE-like global terrestrial water storage change",
         email: "viveky@iisc.ac.in" ,
         imgSrc: "../../assets/images/Research/vivekkumar.webp",
-      },
-      {
-        name: "Sai Vikas Kona" ,
-        'Degree Registered': "PhD" ,
-        'Degree and Affiliation': "M.Tech, Water Resources Engineering | IIT Bhubaneswar" ,
-        'Name of Supervisors': "Dr. Rajarshi Das Bhowmik",
-        email: "saikona@iisc.ac.in" ,
-        imgSrc: "../../assets/images/Research/saivikas.webp",
       },
       {
         name: "Radhika Varshney" ,
@@ -548,6 +531,18 @@ export const researchStudents = [
   {
     Former: [
       {
+        name: "Sai Vikas Kona" ,
+        'Degree Registered': "PhD" ,
+        'Degree and Affiliation': "M.Tech, Water Resources Engineering | IIT Bhubaneswar" ,
+        imgSrc: "../../assets/images/Research/saivikas.webp",
+      },
+      {
+        name: "Diljit Dutta" ,
+        'Degree Registered': "PhD" ,
+        'Degree and Affiliation': "M.Tech | IIT Guwahati" ,
+        imgSrc: "../../assets/images/Research/Diljit_Dutta.webp",
+      },
+      {
         name: "Vishakha Chauhan" ,
         'Degree Registered': "PhD" ,
         'Degree and Affiliation': "M.Sc, Chemistry" ,
@@ -606,6 +601,20 @@ export const researchStudents = [
 ];
 
 export const visitors = [
+      {
+        name: "Prof. Sankar Arumugam",
+        'Designation and University of Visitior': "Professor in the Department of Civil, Construction, and Environmental Engineering at NCSU",
+        Duration: "20 December 2026 - 22 January 2027",
+        website: "https://ccee.ncsu.edu/people/sarumug/",
+        imgSrc: "../../assets/images/Visitors/Prof.Sankar_Arumugam.webp",
+      },
+      {
+        name: "Prof. Ashish Sharma",
+        'Designation and University of Visitior': "Professor of Civil and Environmental Engineering at the University of New South Wales, Sydney, Australia",
+        Duration: "03 December 2026 - 26 January 2027",
+        website: "https://research.unsw.edu.au/people/professor-ashish-sharma",
+        imgSrc: "../../assets/images/Visitors/Prof.Ashish_Sharma.webp",
+      },
       {
         name: "Prof. Kirsten Ngaire Nicholson",
         'Designation and University of Visitior': "Professor Emeritus, School of Earth, Atmosphere and Sustainability, Ball State University, Muncie, Indiana, USA",
