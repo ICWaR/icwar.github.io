@@ -492,6 +492,7 @@ export const researchStudents = [
         'Degree and Affiliation': "M.Tech, Water Resources and Environment Engineering | IISc, Bengaluru (2026)" ,
         'Name of Supervisors': "Dr. Rajarshi Das Bhowmik",
         email: "premsinghk@iisc.ac.in" ,
+        website: "https://premsingh28.github.io/Premsingh_portfolio/",
         imgSrc: "../../assets/images/Research/KatrothPremSingh.webp",
       },
       {
@@ -868,14 +869,6 @@ export const postDoctoralScholars = [
         imgSrc: "../../assets/images/Post Doc/Dr.SumantaSahu.webp",
       },
       {
-        name: "Dr. Poulomee Coomar" ,
-        Designation: "Institute Post-Doctoral Fellow" ,
-        'Degree and Affiliation': "PhD, Hydrogeology | IIT Kharagpur (2025)" ,
-        Project: "Chemical weathering trends using Sr isotopic systematics",
-        email: "poulomeec@iisc.ac.in" ,
-        imgSrc: "../../assets/images/Post Doc/Dr.PoulomeeCoomar.webp",
-      },
-      {
         name: "Dr. Nikita Kush Durgi" ,
         Designation: "Institute Post-Doctoral Fellow" ,
         'Degree and Affiliation': "PhD, Chemistry" ,
@@ -930,10 +923,24 @@ export const postDoctoralScholars = [
         email: "debankanab@iisc.ac.in" ,
         imgSrc: "../../assets/images/Post Doc/Dr.Debankana_Bhattacharjee.webp",
       },
+      {
+        name: " Dr. Shubham Dixit" ,
+        Designation: "Research Associate" ,
+        'Degree and Affiliation': "PhD, Water Resources Engineering (Hydroclimatic Extremes) | IIT (BHU) Varanasi (2026)" ,
+        Project: "Development of an Integrated Flood Forecast System for Bengaluru City",
+        email: "" ,
+        website: "https://shubhamdixit2407.github.io/ ",
+        imgSrc: "../../assets/images/Post Doc/Dr.Shubham_Dixit.webp",
+      },
     ],
   },
   {
     Former: [
+      {
+        name: "Dr. Poulomee Coomar" ,
+        Designation: "Institute Post-Doctoral Fellow" ,
+        imgSrc: "../../assets/images/Post Doc/Dr.PoulomeeCoomar.webp",
+      },
       {
         name: "Dr. Rajani Pandey" ,
         Designation: "Research Associate" ,

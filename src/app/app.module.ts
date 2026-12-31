@@ -33,7 +33,6 @@ import { NewslettersComponent } from './views/newsletters/newsletters.component'
 import { PeopleDirectoryComponent } from './views/people-directory/people-directory.component';
 import { GRACEHackweekComponent } from './views/grace-hackweek/grace-hackweek.component';
 import { WellnessComponent } from './views/wellness/wellness.component';
-import { KrishnakpComponent } from './views/krishnakp/krishnakp.component';
 import { OshByAllComponent } from './views/osh-by-all/osh-by-all.component';
 
 @NgModule({
@@ -70,7 +69,6 @@ import { OshByAllComponent } from './views/osh-by-all/osh-by-all.component';
     PeopleDirectoryComponent,
     GRACEHackweekComponent,
     WellnessComponent,
-    KrishnakpComponent,
     OshByAllComponent
   ],
   bootstrap: [AppComponent],

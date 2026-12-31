@@ -24,7 +24,6 @@ import { NewslettersComponent } from './views/newsletters/newsletters.component'
 import { PeopleDirectoryComponent } from './views/people-directory/people-directory.component';
 import { GRACEHackweekComponent } from './views/grace-hackweek/grace-hackweek.component';
 import { WellnessComponent } from './views/wellness/wellness.component';
-import { KrishnakpComponent } from './views/krishnakp/krishnakp.component';
 import { OshByAllComponent } from './views/osh-by-all/osh-by-all.component';
 
 const routes: Routes = [
@@ -64,7 +63,6 @@ const routes: Routes = [
   {path : 'people-directory', component:PeopleDirectoryComponent},
   {path : 'wellness', component:WellnessComponent},
   {path : 'osh-by-all', component:OshByAllComponent},
-  {path : 'krishnakp', component:KrishnakpComponent},
   {path:'**',component:PageNotFoundComponent}
 
 ];
